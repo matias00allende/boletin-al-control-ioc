@@ -53,5 +53,5 @@ obligatoria. Ver `LICENSE`.
 
 ## Contacto
 
-Matías Allende - matias00allende@users.noreply.github.com
+Matías Allende - [GitHub](https://github.com/matias00allende)
 LinkedIn: https://www.linkedin.com/in/matiasallende/
